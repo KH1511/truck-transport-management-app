@@ -1,0 +1,78 @@
+{
+  "project_info": {
+    "project_number": "671699781678",
+    "project_id": "prime-framing-348413",
+    "storage_bucket": "prime-framing-348413.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:671699781678:android:a9c5f00b12d50b00c7f7bf",
+        "android_client_info": {
+          "package_name": "com.flutterflow.courti"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "671699781678-2ob500pr5uppr949fs5hii0d6sjvljgl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.flutterflow.courti",
+            "certificate_hash": "60ad554ec075ba6dca55d07e99c29d350667f38f"
+          }
+        },
+        {
+          "client_id": "671699781678-i8lgvqtl4c68ldp6qn9caodij188fapi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.flutterflow.courti",
+            "certificate_hash": "fecad06d7d45069bac9ae2c1e79babebcd24ee68"
+          }
+        },
+        {
+          "client_id": "671699781678-ikie1h6c4revv4re1hrhcf94h5emm1vv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.flutterflow.courti",
+            "certificate_hash": "708a343114401682e70b7066fc4db55db805bcd3"
+          }
+        },
+        {
+          "client_id": "671699781678-qr8msnel1smmqfancgielt3r62clmrth.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.flutterflow.courti",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "671699781678-lkr5917e86oataqja5a66o50mfcfsjkt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8HDmbCTZMMph179CsFkG3AY6uFQtTE4c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "671699781678-lkr5917e86oataqja5a66o50mfcfsjkt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "671699781678-jpks7lhqb6cr6s54mg4jnm51sobp9rk9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.flutterflow.courti"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
